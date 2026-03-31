@@ -1,5 +1,7 @@
 import About from "../components/home-page/About";
+import Gallery from "../components/home-page/Gallery";
 import Hero from "../components/home-page/Hero";
+import Process from "../components/home-page/Process";
 import Services from "../components/home-page/Services";
 import Values from "../components/home-page/Values";
 
@@ -20,14 +22,10 @@ export default function Home() {
       <Services />
 
       {/* Process Preview */}
-      <section id="process-preview" className="py-24 bg-gray-50">
-        <p className="text-gray-400 text-center">Process Preview Section</p>
-      </section>
+      <Process />
 
       {/* Gallery Preview */}
-      <section id="gallery-preview" className="py-24 bg-white">
-        <p className="text-gray-400 text-center">Gallery Preview Section</p>
-      </section>
+      <Gallery />
 
       {/* CTA Banner */}
       <section id="cta" className="py-24 bg-primary">
